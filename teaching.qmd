@@ -1,0 +1,8 @@
+---
+title: "Teaching"
+pagetitle: "Teaching | Joseph Siaw Akowuah"
+---
+
+My teaching interests lie in comparative politics, the politics of political violence and civil resistance, and quantitative methods for the social sciences. I am committed to making statistical training accessible to students who are new to it, with an emphasis on reproducible analysis in R.
+
+Course listings and syllabi will be added here as they become available.

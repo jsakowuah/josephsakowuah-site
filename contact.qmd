@@ -1,0 +1,24 @@
+---
+title: "Contact"
+pagetitle: "Contact | Joseph Siaw Akowuah"
+---
+
+::: {.contact-grid}
+Email
+: [you@wsu.edu](mailto:you@wsu.edu) [(update with your address)]{.muted}
+
+Department
+: School of Politics, Philosophy, and Public Affairs
+
+University
+: Washington State University
+
+Location
+: Pullman, Washington
+
+Scholar
+: [Google Scholar](#) [(add link)]{.muted}
+
+CV
+: [Download CV](#) [(add link)]{.muted}
+:::

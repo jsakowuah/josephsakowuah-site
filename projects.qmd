@@ -1,0 +1,22 @@
+---
+title: "Projects"
+pagetitle: "Projects | Joseph Siaw Akowuah"
+---
+
+### Electoral Contention and Violence (ECAV)
+
+*Data Extension Manager*
+
+I manage the extension of the ECAV project, which records contentious and violent events surrounding elections. The role involves coordinating data collection, coding standards, and the integration of ECAV with complementary event datasets for downstream analysis.
+
+### Applied Survey Research
+
+*Graduate research assistant*
+
+I contribute to applied research assistantships that translate survey and administrative data into policy-relevant analysis, including workforce studies built on professional survey instruments.
+
+### Study Peak Consult
+
+*Founder and director*
+
+Study Peak Consult supports prospective graduate students through the application process. I have assisted clients with curriculum vitae preparation, faculty inquiry correspondence, and the wider set of materials required for competitive graduate applications.
