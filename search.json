@@ -1,0 +1,37 @@
+[
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "My teaching interests lie in comparative politics, the politics of political violence and civil resistance, and quantitative methods for the social sciences. I am committed to making statistical training accessible to students who are new to it, with an emphasis on reproducible analysis in R.\nCourse listings and syllabi will be added here as they become available."
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Electoral Contention and Violence (ECAV)\nData Extension Manager\nI manage the extension of the ECAV project, which records contentious and violent events surrounding elections. The role involves coordinating data collection, coding standards, and the integration of ECAV with complementary event datasets for downstream analysis.\n\n\nApplied Survey Research\nGraduate research assistant\nI contribute to applied research assistantships that translate survey and administrative data into policy-relevant analysis, including workforce studies built on professional survey instruments.\n\n\nStudy Peak Consult\nFounder and director\nStudy Peak Consult supports prospective graduate students through the application process. I have assisted clients with curriculum vitae preparation, faculty inquiry correspondence, and the wider set of materials required for competitive graduate applications."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Email\n\nyou@wsu.edu (update with your address)\n\nDepartment\n\nSchool of Politics, Philosophy, and Public Affairs\n\nUniversity\n\nWashington State University\n\nLocation\n\nPullman, Washington\n\nScholar\n\nGoogle Scholar (add link)\n\nCV\n\nDownload CV (add link)"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Joseph Siaw Akowuah",
+    "section": "",
+    "text": "JSA\n\n\n\nJoseph Siaw Akowuah\n\nPh.D. Candidate in Political Science · Washington State University\n\n\n\nI am a Ph.D. candidate in Political Science at Washington State University’s School of Politics, Philosophy, and Public Affairs, where I am concurrently pursuing an M.S. in Statistics. My research examines political violence, civil resistance, and contentious politics, with a regional focus on African politics and elections.\nMy work combines large-N quantitative analysis with comparative case study methods. I am particularly interested in how armed and unarmed political actors relate to civilian populations, and in how those relationships shape violence during elections and the survival of resistance organizations over time. I work primarily in R and LaTeX, and my methodological training spans the statistical analysis of conflict event data, survival analysis, and selection models.\nI serve as Data Extension Manager for the Electoral Contention and Violence (ECAV) project and as a research assistant on applied survey research. Prior to graduate study, I worked at the Kumasi Metropolitan Assembly in Ghana. I also direct Study Peak Consult, an educational consulting practice that supports students through the graduate application process."
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Targets and Territories Dissertation\nDissertation project · defense targeted for December 2027\nMy dissertation develops a theory of rebel violence during elections. I argue that the way armed groups depend on civilian audiences, together with whether their electoral aims are process-directed or outcome-directed, shapes the form that violence takes. The argument yields a typology of four strategies, distinguishing disruption, decapitation, devastation, and suppression.\nThe project pairs large-N models drawn from ACLED, ECAV, and the UCDP Georeferenced Event Dataset with structured case comparisons, including Boko Haram in Nigeria and RENAMO in Mozambique. The case analysis proceeds through secondary-source process tracing built on the BAAD and DECO data collections.\n\n\nWhen Do Social Movements Persist? Working paper\nPrepared for the American Political Science Association meeting\nThis paper asks why some social movement organizations endure while others collapse. I propose an anchored brokerage framework, which holds that persistence depends jointly on an organization’s embeddedness within its own social base and on its brokerage across cleavage lines. The analysis draws on the ARC 2.0 dataset, covering 913 resistance organizations across 42 countries, and estimates negative binomial models of organizational survival.\n\n\nParty Institutionalization Co-authored\nIn progress · building on work presented at the Southern Political Science Association\nA co-authored project extending earlier conference work on the institutionalization of political parties. Further details will be posted as the paper develops.\n\n\nMethodological interests\nMy applied work centers on the quantitative study of conflict and contention. This includes probit and negative binomial models, survival and mixed-effects methods, endogeneity correction, and selection models, alongside the construction and integration of large event-data pipelines in R."
+  }
+]
